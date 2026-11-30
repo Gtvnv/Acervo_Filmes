@@ -901,9 +901,46 @@ const FILMES = [
       "O monstro nunca foi o problema, o problema era o preconceito. Um soco no estômago disfarçado de desenho colorido da Netflix",
       "Casal que o reino separou à força e a gente torcendo pros dois voltarem"
     ]
+  },
+  {
+    titulo: "Entergalactic",
+    tituloBusca: "Entergalactic",
+    imdbId: "tt10687116",
+    ano: 2022,
+    posterUrl: "",
+    data: "2026-11-29",
+    nota: 5,
+    sinopse: "Jabari, um artista de estilo streetwear à beira do sucesso, se muda para o apartamento dos sonhos em Manhattan e se apaixona pela vizinha, Meadow. Agora precisa descobrir se consegue abrir espaço para o amor na vida.",
+    piadas: [
+      "O cara tem dois amigos: o putífero e o criminoso",
+      "O cara seguindo a ex no Instagram, sinistro",
+      "COMEU A EX E METEU \"NÃO É VOCÊ, SOU EU\" KKKKKKK",
+      "Por que todo negro é maconheiro?",
+      "O cara fumou, usou bala, cogumelo e bebeu, tudo em um domingo e tinha que trabalhar na segunda",
+      "O amigo falando que tá recebendo espancamento de planta KKKKKK",
+      "Mexicano com espírito de branco",
+      "Reed pau no cu, tinha tomado um gancho",
+      "Quem a foda é o Reed? Fica quieto, zé ruela",
+      "\"Ah, eu era capitão no clube de boxe\", vai tomar no cu",
+      "O CARA BATENDO UMA PRA VIZINHA QUE ACABOU DE CONHECER KKKKKK",
+      "O CARA ATENDENDO A VIZINHA DE PAU DURO",
+      "A vizinha é carnívora, chamou o vizinho pro almoço",
+      "\"Hambúrguer vegano de feijão moyashi\", passei mal só de imaginar",
+      "OBS: O HAMBÚRGUER É BOM PRA CARAI KKKKKKKKKK",
+      "O amigo descrevendo uma RAIMUNDO (o amigo putífero)",
+      "O CARA COMEU A MULHER NA LAVANDERIA (o amigo putífero)",
+      "O CARA COMEU UMA HACKER RUSSA, QUE POHA É ESSA (o amigo putífero)",
+      "A amiga da Meadow falando que baba em branquelo, E ELA METENDO UM \"EU NÃO FODO COM BRANCOS\"",
+      "A FODENDO FESTA DA XOXOTA",
+      "Empadinha de xereca, os cara se superaram",
+      "Existe um contrato social masculino: tem a menina que você tá PEGANDO e a que você tá FICANDO, ambas têm tratamentos diferentes entre os manos",
+      "OBS: Contei pra mozinho como apresentei ela pros meus amigos",
+      "\"ROLAS NÃO PASSARAM\"",
+      "OS UNIVERSOS MASCULINO E FEMININO SÃO MUITO DIFERENTES",
+      "Essa estória da blusa nem por um caralho colaria na vida real",
+      "Jabari tem o selo de babaca (dado pela mozinho)"
+    ]
   }
-
 ];
-
 /* Não mexa nesta linha — ela disponibiliza os filmes pra página. */
 if (typeof window !== "undefined") { window.FILMES = FILMES; }
