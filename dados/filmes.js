@@ -940,6 +940,43 @@ const FILMES = [
       "Essa estória da blusa nem por um caralho colaria na vida real",
       "Jabari tem o selo de babaca (dado pela mozinho)"
     ]
+  },
+  {
+    titulo: "Cruella",
+    tituloBusca: "Cruella",
+    imdbId: "tt3228774",
+    ano: 2021,
+    posterUrl: "",
+    data: "2026-11-29",
+    nota: 5,
+    sinopse: "Na Londres dos anos 1970, em meio à revolução do punk rock, Estella é uma jovem inteligente e criativa determinada a fazer sucesso no mundo da moda. Seu talento chama a atenção da Baronesa von Hellman, uma lenda da moda devastadoramente chique e cruel, mas o relacionamento entre as duas desencadeia eventos e revelações que fazem Estella abraçar seu lado rebelde e se transformar na irreverente e vingativa Cruella.",
+    piadas: [
+      "Criação maluca do carai",
+      "Mataram a mãe, pqp",
+      "A menina tá lembrando das coisas pela metade pelo visto",
+      "Caralho, conseguiu pular em um caminhão e não foi roubada",
+      "DORMIU NA PRAÇA E NÃO FOI TRAFICADA",
+      "3 crianças se virando sem pais, confia que sobreviveriam",
+      "Poha, como eles sobreviveram 10 anos?",
+      "Ah, sobreviveram roubando KKKKKKKKK",
+      "Os irmãs da Stella são ninjas de mais",
+      "Gerente da loja de roupa é claramente gay",
+      "Nu, Stella meteu o jornal no vestido e conseguiu emprego",
+      "Os estilistas estão em uma seita trabalhando para a baronesa",
+      "Vestidos mais ou menos, bem esquisitos",
+      "A baronesa roubou o colar da mãe da Stella",
+      "Caralho, a baronesa realmente matou a mãe da Stella",
+      "Agora a Stella virou a Cruella",
+      "Cruella babaca nível master",
+      "Pqp, Cruella tem presença, vestido vermelho lindo",
+      "Tá poha, virou briga de peixe grande",
+      "O vestido de lixo foi criativo",
+      "O VESTIDO DE MISSANGA X O DE DALMATA FOI DO CARALHO",
+      "PUTA QUE PARIU, CRUELLA É FILHA DA BARONESA NA VERDADE",
+      "Sequência 007 de vingança",
+      "A MULHER FEZ UM VESTIDO DE PARAQUEDAS",
+      "Stella morreu, agora só tem a Cruella Devil"
+    ]
   }
 ];
 /* Não mexa nesta linha — ela disponibiliza os filmes pra página. */
