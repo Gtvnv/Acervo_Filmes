@@ -947,7 +947,7 @@ const FILMES = [
     imdbId: "tt3228774",
     ano: 2021,
     posterUrl: "",
-    data: "2026-11-29",
+    data: "2026-11-30",
     nota: 5,
     sinopse: "Na Londres dos anos 1970, em meio à revolução do punk rock, Estella é uma jovem inteligente e criativa determinada a fazer sucesso no mundo da moda. Seu talento chama a atenção da Baronesa von Hellman, uma lenda da moda devastadoramente chique e cruel, mas o relacionamento entre as duas desencadeia eventos e revelações que fazem Estella abraçar seu lado rebelde e se transformar na irreverente e vingativa Cruella.",
     piadas: [
