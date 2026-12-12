@@ -1016,7 +1016,38 @@ const FILMES = [
       "QQ É BIRDO?",
       "O BUNDOG REBOLA MUITO",
       "O PODER DO TESÃO FAZ VOAR",
-      "Blu torou a jade enquanto ela recuperava do machucado e não podia voar, juntou o útil ao agradável",
+      "Blu torou a jade enquanto ela recuperava do machucado e não podia voar, juntou o útil ao agradável"
+    ]
+  },
+  {
+      titulo: "Rio 2",
+    tituloBusca: "Rio 2",
+    imdbId: "tt2357291",
+    ano: 2014,
+    saga: "Rio",
+    ordem: 2,
+    posterUrl: "",
+    data: "2026-12-09",
+    nota: 5,
+    sinopse: "Blu, Jade e seus três filhos deixam o conforto do Rio de Janeiro e viajam até a Amazônia depois de descobrirem que podem não ser as últimas araras-azuis do mundo. Enquanto Jade reencontra sua família e seu passado na selva, Blu precisa lidar com um sogro exigente, um rival galanteador e o retorno vingativo da cacatua Nigel.",
+    piadas: [
+      "A galinha chegando na Amazônia querendo transar, Túlio é lerdo.",
+      "Blu segue domesticado e corrompendo os meninos",
+      "Jade mentindo pro Blu sobre visitar a amazônia",
+      "Tadinha do Doguinho, excluído de novo",
+      "A PERERECA LOUCA NA CACATUA",
+      "A cacatua com flashbacks de guerra",
+      "Tadinho do tamanduá",
+      "Qualquer homem iria querer matar o Roberto",
+      "ROBERTO COM PAPO DE TALARICO",
+      "Araras são igual índios",
+      "O sogro querendo matar o Blu",
+      "Obs da mozin: o mundo masculino é triste (sim, ele é)",
+      "Cenas pesadíssimas se não fosse infantil",
+      "Blu fazendo gol contra",
+      "ROBERTO JÁ FOI DE ESTIMAÇÃO",
+      "Blu muito fofo acima de tudo",
+      "A PERERECA PEGOU A CACATUA"
     ]
   }
 ];
